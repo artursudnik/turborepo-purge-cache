@@ -7,7 +7,7 @@ const globals = require('globals');
 
 module.exports = [
   {
-    ignores: ['eslint.config.js', 'dist/**/*'],
+    ignores: ['eslint.config.js', '.ncurc.js', 'dist/**/*'],
   },
   eslint.configs.recommended,
   ...tsEslint.configs.recommended,
