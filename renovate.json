@@ -22,12 +22,6 @@
     {
       "matchFileNames": [".github/workflows/**"],
       "automerge": false
-    },
-    {
-      "matchPackageNames": ["pnpm"],
-      "matchManagers": ["npm", "corepack"],
-      "matchDepTypes": ["packageManager"],
-      "rangeStrategy": "pin"
     }
   ]
 }
