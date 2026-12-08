@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.1.2](https://github.com/artursudnik/turborepo-purge-cache/compare/v1.1.1...v1.1.2) (2026-12-08)
+
+
+### Bug Fixes
+
+* **deps:** update dependency commander to v15.1.0 ([#262](https://github.com/artursudnik/turborepo-purge-cache/issues/262)) ([283a10d](https://github.com/artursudnik/turborepo-purge-cache/commit/283a10d0e4ef31abd68fd1f392de52a3db297180))
+* **deps:** update dependency zod to v4.6.7 ([#238](https://github.com/artursudnik/turborepo-purge-cache/issues/238)) ([9695aa1](https://github.com/artursudnik/turborepo-purge-cache/commit/9695aa1831eb443893dbbdfac32be5d71de772c5))
+
 ## [1.1.1](https://github.com/artursudnik/turborepo-purge-cache/compare/v1.1.0...v1.1.1) (2026-02-03)
 
 
