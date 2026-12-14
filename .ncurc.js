@@ -1,7 +1,7 @@
 /** @type {import('npm-check-updates').RcOptions} */
 module.exports = {
   interactive: false,
-  dep: ['prod', 'dev', 'optional'],
+  dep: ['prod', 'dev', 'optional', 'devEngines'],
   target: 'minor',
   format: [
     'dep',
