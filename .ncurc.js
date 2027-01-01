@@ -2,7 +2,7 @@
 module.exports = {
   interactive: true,
   dep: ['prod', 'dev', 'optional', 'devEngines'],
-  target: 'minor',
+  target: 'latest',
   format: [
     'dep',
     'group',
